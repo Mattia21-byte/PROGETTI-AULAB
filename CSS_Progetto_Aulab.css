@@ -1,0 +1,131 @@
+
+/* FONT FAMILY */
+
+*{
+    font-family: "Cabin", sans-serif;
+    
+}
+
+h1, h2, h3{
+    
+    font-family: "Rammetto One", sans-serif;
+    
+}
+
+/* ROOTS BOOTSTRAP */
+:root{
+    
+    --bl:rgb(32, 36, 39);
+    --wh:rgb(253, 253, 253);
+    --ye:rgb(247, 217, 0);
+    
+}
+
+.bk-bl{
+    
+    background-color: var(--bl);
+}
+
+.bk-wh{
+    
+    background-color: var(--wh);
+}
+
+.bk-ye{
+    
+    background-color: var(--ye);
+}
+
+.tx-bl{
+    
+    color: var(--bl);
+}
+
+.tx-wh{
+    
+    color: var(--wh);
+    
+}
+
+.tx-ye{
+    
+    color: var(--ye);
+}
+
+/* SEZIONI */
+
+.hero{
+    min-height: 100vh;
+    background: url("MEDIA/BG-1.jpg");
+    background-size: cover;
+    background-position: center;
+    
+}
+
+
+.sezione1{
+    
+    background-color: rgb(17, 2, 59);
+}
+
+.sezione2{
+    min-height: 100vh;
+    background: url("MEDIA/bg-2.jpg");
+    background-size: cover;
+    background-position: center;
+    
+}
+
+.sezione3{
+    background-color: rgb(17, 2, 59) ;
+}
+
+.sezione4{
+    min-height: 100vh;
+    background: url(MEDIA/bg-3.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+
+/* BOTTONI */
+
+
+.bottone1:hover{
+    
+    background-color: red;
+    color: var(--wh);
+    border-color: red;
+    transition: 0.5 ease;
+}
+
+.bottone2{
+    background-color: var(--ye);
+    color: var(--bl);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    
+}
+
+.bottone2:hover{
+    background-color: red;
+    color: var(--wh);
+    border-color: red;
+    transition: 0.5s ease;
+    
+}
+/* FORM */
+/* box-shadow: assex assey blur poi rgba */
+.form-card{
+    background-color:rgb(17, 2, 59);
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+
+}
+/* LOGO */
+.logo-aulab-futur{
+    border-radius: 50%;
+}
+
